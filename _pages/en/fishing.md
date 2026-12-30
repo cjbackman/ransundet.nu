@@ -38,7 +38,7 @@ Please note that annual licences are valid for the calendar year. This means tha
 
 ## Boat rental
 
-Boats are available for rent at some of the fishing waters within the Ransundet FVO. For questions about this, please contact Karl-Ivar Persson, 070-209 35 17, [Ransundet](https://goo.gl/maps/tJ22soxXNKhotreW8).
+Boats are available for rent at Ransundssjön, Spjuttjärn and Storharrtjärnen. For questions about this, please contact Karl-Ivar Persson, 070-209 35 17, [Ransundet](https://goo.gl/maps/tJ22soxXNKhotreW8).
 
 ## Regulations
 

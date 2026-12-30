@@ -38,7 +38,7 @@ Bitte beachten Sie, dass Jahreskarten für das Kalenderjahr gelten. Wenn Sie zum
 
 ## Bootsverleih
 
-An einigen Angelgewässern im FVO Ransundet können Boote gemietet werden. Bei Fragen dazu wenden Sie sich bitte an Karl-Ivar Persson, 070-209 35 17, [Ransundet](https://goo.gl/maps/tJ22soxXNKhotreW8).
+Am Ransundssjön, am Spjuttjärn und am Storharrtjärnen können Boote gemietet werden. Bei Fragen dazu wenden Sie sich bitte an Karl-Ivar Persson, 070-209 35 17, [Ransundet](https://goo.gl/maps/tJ22soxXNKhotreW8).
 
 ## Bestimmungen
 
