@@ -35,7 +35,7 @@ Observera att årskorten gäller för kalenderår. Det betyder att om du köper 
 
 ## Båtuthyrning
 
-Båtar finns att hyra i Ransundssjön, Spjuttjärn och Storharrtjärnen. Boka och betala båten online på [iFiske](https://www.ifiske.se/fiskekort-ransundet.htm), på samma sida som fiskekorten, eller boka genom att kontakta Karl-Ivar Persson, [070-475 94 24](tel:+46704759424), [Ransundet](https://goo.gl/maps/tJ22soxXNKhotreW8).
+Båtar finns att hyra i Ransundssjön, Spjuttjärnen och Storharrtjärnen. Boka och betala båten online på [iFiske](https://www.ifiske.se/fiskekort-ransundet.htm), på samma sida som fiskekorten, eller boka genom att kontakta Karl-Ivar Persson, [070-475 94 24](tel:+46704759424), [Ransundet](https://goo.gl/maps/tJ22soxXNKhotreW8).
 
 ## Bestämmelser
 
@@ -56,7 +56,7 @@ Båtar finns att hyra i Ransundssjön, Spjuttjärn och Storharrtjärnen. Boka oc
 
 **Ransundssjön.** Ransundssjön ligger i Ransundet med gångavstånd från parkering.
 
-**Övrigt.** Övriga sjöar är väl utmärkta med skyltar vid befintliga stigar och leder. Vid Rånden, Stöpsjön och Spjuttjärn finns även vindskydd med utedass samt vid Gällerötjärn finns raststuga och utedass.
+**Övrigt.** Övriga sjöar är väl utmärkta med skyltar vid befintliga stigar och leder. Vid Rånden, Stöpsjön och Spjuttjärnen finns även vindskydd med utedass samt vid Gällerötjärn finns raststuga och utedass.
 
 ## Sjöar
 
