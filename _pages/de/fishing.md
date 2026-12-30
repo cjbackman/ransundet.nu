@@ -38,7 +38,7 @@ Bitte beachten Sie, dass Jahreskarten für das Kalenderjahr gelten. Wenn Sie zum
 
 ## Bootsverleih
 
-Am Ransundssjön, am Spjuttjärn und am Storharrtjärnen können Boote gemietet werden. Bei Fragen dazu wenden Sie sich bitte an Karl-Ivar Persson, [070-475 94 24](tel:+46704759424), [Ransundet](https://goo.gl/maps/tJ22soxXNKhotreW8).
+Am Ransundssjön, am Spjuttjärn und am Storharrtjärnen können Boote gemietet werden. Boote können Sie online bei [iFiske](https://www.ifiske.se/de/angelkarte-ransundet.htm) buchen und bezahlen, auf derselben Seite wie die Angelkarten. Bei Fragen dazu wenden Sie sich bitte an Karl-Ivar Persson, [070-475 94 24](tel:+46704759424), [Ransundet](https://goo.gl/maps/tJ22soxXNKhotreW8).
 
 ## Bestimmungen
 
