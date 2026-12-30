@@ -35,7 +35,7 @@ Observera att årskorten gäller för kalenderår. Det betyder att om du köper 
 
 ## Båtuthyrning
 
-Båtar finns att hyra i Ransundssjön, Spjuttjärn och Storharrtjärnen. För frågor gällande detta vänligen kontakta Karl-Ivar Persson, 070-209 35 17, [Ransundet](https://goo.gl/maps/tJ22soxXNKhotreW8).
+Båtar finns att hyra i Ransundssjön, Spjuttjärn och Storharrtjärnen. För frågor gällande detta vänligen kontakta Karl-Ivar Persson, [070-475 94 24](tel:+46704759424), [Ransundet](https://goo.gl/maps/tJ22soxXNKhotreW8).
 
 ## Bestämmelser
 
