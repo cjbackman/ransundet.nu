@@ -38,7 +38,7 @@ Please note that annual licences are valid for the calendar year. This means tha
 
 ## Boat rental
 
-Boats are available for rent at Ransundssjön, Spjuttjärnen and Storharrtjärnen. Book and pay for a boat online at [iFiske](https://www.ifiske.se/en/fishing-permit-ransundet.htm), on the same page as the fishing licences, or book by contacting Karl-Ivar Persson, [070-475 94 24](tel:+46704759424), [Ransundet](https://goo.gl/maps/tJ22soxXNKhotreW8).
+Boats are available for rent at Ransundssjön, Spjuttjärnen and Storharrtjärnen. Book and pay for a boat online at [iFiske](https://www.ifiske.se/en/fishing-permit-ransundet.htm), on the same page as the fishing licences.
 
 ## Regulations
 
