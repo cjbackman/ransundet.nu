@@ -12,9 +12,9 @@ Ransundet offers great opportunities for fishing and other nature experiences. I
 
 ## Fishing licences
 
-Buy your fishing licence online and get the confirmation by email and text message at [iFiske](https://www.ifiske.se/fiskekort-ransundssjon-storrassen-mfl.htm).
+Buy your fishing licence online and get the confirmation by email and text message at [iFiske](https://www.ifiske.se/en/fishing-permit-ransundet.htm).
 
-[ ![iFiske](https://github.com/cjbackman/ransundet.nu/raw/gh-pages/assets/images/ifiske.png) ](https://www.ifiske.se/fiskekort-ransundssjon-storrassen-mfl.htm)
+[ ![iFiske](https://github.com/cjbackman/ransundet.nu/raw/gh-pages/assets/images/ifiske.png) ](https://www.ifiske.se/en/fishing-permit-ransundet.htm)
 
 Fishing licences can also be bought at the following places:
 

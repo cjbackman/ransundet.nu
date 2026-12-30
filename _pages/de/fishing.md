@@ -12,9 +12,9 @@ In Ransundet gibt es hervorragende Möglichkeiten zum Angeln und für andere Nat
 
 ## Angelkarten
 
-Kaufen Sie Ihre Angelkarte online bei [iFiske](https://www.ifiske.se/fiskekort-ransundssjon-storrassen-mfl.htm) und erhalten Sie die Bestätigung per E-Mail und SMS.
+Kaufen Sie Ihre Angelkarte online bei [iFiske](https://www.ifiske.se/de/angelkarte-ransundet.htm) und erhalten Sie die Bestätigung per E-Mail und SMS.
 
-[ ![iFiske](https://github.com/cjbackman/ransundet.nu/raw/gh-pages/assets/images/ifiske.png) ](https://www.ifiske.se/fiskekort-ransundssjon-storrassen-mfl.htm)
+[ ![iFiske](https://github.com/cjbackman/ransundet.nu/raw/gh-pages/assets/images/ifiske.png) ](https://www.ifiske.se/de/angelkarte-ransundet.htm)
 
 Angelkarten sind außerdem an folgenden Stellen erhältlich:
 

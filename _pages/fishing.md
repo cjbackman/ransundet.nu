@@ -9,9 +9,9 @@ I Ransundet finns det goda möjligheter till fiske och andra naturupplevelser. T
 
 ## Fiskekort
 
-Köp ditt fiskekort online och få bekräftelsen via mail och sms på [iFiske](https://www.ifiske.se/fiskekort-ransundssjon-storrassen-mfl.htm).
+Köp ditt fiskekort online och få bekräftelsen via mail och sms på [iFiske](https://www.ifiske.se/fiskekort-ransundet.htm).
 
-[ ![iFiske](https://github.com/cjbackman/ransundet.nu/raw/gh-pages/assets/images/ifiske.png) ](https://www.ifiske.se/fiskekort-ransundssjon-storrassen-mfl.htm)
+[ ![iFiske](https://github.com/cjbackman/ransundet.nu/raw/gh-pages/assets/images/ifiske.png) ](https://www.ifiske.se/fiskekort-ransundet.htm)
 
 Det går även att köpa fiskekort på följande ställen:
 
