@@ -22,6 +22,8 @@ Det går även att köpa fiskekort på följande ställen:
 - [Turistbyrån, Hede](https://www.facebook.com/sonfjalletnaturochkultur/)
 - [Jennys Stugor, Långå](http://www.jennysstugor.se/sommar/sv/index.html)
 
+Det går även att betala fiskekortet via banköverföring till bankgiro 544-0334 (Handelsbanken).
+
 ### Priser
 
 | Gitlighet    | Pris    |
